@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %} Spice House {% endblock %}</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CDN (development ke liye – fast testing) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'spice-orange': '#FF6B00',
+                        'spice-gold':   '#D4AF37',
+                        'dark-bg':      '#000000',
+                        'card-dark':    '#1F2937',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        heading: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+
+
+    </script>
+</head>
+<body class="bg-dark-bg text-white min-h-screen font-sans">
+    {% block content  %}
+    {% endblock %}
+
+    <!-- Bottom Navigation -->
+    <nav class="fixed bottom-0 left-0 right-0 bg-card-dark border-t border-gray-700 py-3 px-6 flex justify-around z-50">
+        <a href="/" class="flex flex-col items-center text-spice-orange">
+            <span class="text-2xl">🏠</span>
+            <span class="text-xs mt-1">Home</span>
+        </a>
+        <a href="/menu/" class="flex flex-col items-center hover:text-spice-orange">
+            <span class="text-2xl">📋</span>
+            <span class="text-xs mt-1">Menu</span>
+        </a>
+        <a href="/cart/" class="flex flex-col items-center hover:text-spice-orange">
+            <span class="text-2xl">🛒</span>
+            <span class="text-xs mt-1">Cart</span>
+        </a>
+        <a href="/profile/" class="flex flex-col items-center hover:text-spice-orange">
+            <span class="text-2xl">👤</span>
+            <span class="text-xs mt-1">Profile</span>
+        </a>
+    </nav>
+
+    
+</body>
+</html> 

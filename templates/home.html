@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Spice House - Authentic indian food{% endblock %}
+{% block content %}
+
+<!-- Hero Section -->
+    <header class="relative h-80">
+        <div class="absolute inset-0 bg-gradient-to-b from-black/50 to-transparent z-10"></div>
+        <img src="{% static 'images/hero-dishes.jpg' %}" alt="Indian Thali" class="w-full h-full object-cover">
+        <div class="absolute inset-0 z-20 flex flex-col justify-center items-center text-center px-4">
+            <h1 class="text-5xl font-heading text-spice-gold">The Hunger Zone</h1>
+            <p class="text-xl mt-2">Authentic Indian Flavors</p>
+            <p class="text-lg mt-1 opacity-90">Your Location: Godda</p>
+            <div class="mt-6 bg-spice-orange px-8 py-4 rounded-full text-2xl font-bold">
+                50% OFF
+            </div>
+        </div>
+    </header>
+
+    <div class="p-6">
+        <h2 class="text-3xl font-bold mb-4">Welcome!</h2>
+        <p>Ab yahan se aage specials, veg, non-veg sections add karenge.</p>
+    </div>
+
+{% endblock %}
